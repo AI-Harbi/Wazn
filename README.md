@@ -1,6 +1,6 @@
 # وزن · wazn
 
-Finds the metre (بحر) of an Arabic verse. One Python file, no dependencies.
+Finds the metre (بحر) of an Arabic verse in one Python file, no dependencies.
 
 [English](#english) · [العربية](#العربية)
 
